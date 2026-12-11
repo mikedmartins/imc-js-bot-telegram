@@ -18,12 +18,19 @@
 ## Como executar
 
 1. Crie um bot com o [@BotFather](https://t.me/BotFather) e copie o token.
-2. Coloque o token na constante `token` em `imc.js`.
-3. Instale a dependência e rode:
+2. Instale as dependências e rode, passando o token por variável de ambiente:
 
 ```bash
-npm install node-telegram-bot-api
-node imc.js
+npm install
+export TELEGRAM_TOKEN=seu-token-aqui   # no Windows: set TELEGRAM_TOKEN=seu-token-aqui
+npm start
+```
+
+## Estrutura
+
+```
+src/imc.js      bot e cálculo do IMC
+package.json    dependências e script de início
 ```
 
 ## Licença

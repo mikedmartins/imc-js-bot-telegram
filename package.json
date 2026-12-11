@@ -1,0 +1,17 @@
+{
+  "name": "imc-js-bot-telegram",
+  "version": "1.0.0",
+  "description": "Bot do Telegram que calcula o IMC a partir do peso e da altura",
+  "main": "src/imc.js",
+  "scripts": {
+    "start": "node src/imc.js"
+  },
+  "author": "Mike Martins",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.67.0"
+  }
+}
